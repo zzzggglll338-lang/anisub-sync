@@ -1,0 +1,30 @@
+name: Bug report / 问题反馈
+description: Report something that does not work as expected / 报告不符合预期的行为
+labels: [bug]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened? / 发生了什么？
+      description: What did you run, what did you expect, and what happened instead?
+      placeholder: anisub-sync merge top.srt bottom.srt -o out.ass
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Minimal sample / 最小复现样本
+      description: >-
+        A few invented subtitle cues that reproduce the problem. Please do
+        not paste copyrighted dialogue or personal information.
+        请贴几条自创字幕复现问题，不要贴受版权保护的原台词或个人信息。
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version / 版本
+      description: Output of `anisub-sync --version` and your Python version.
+      placeholder: anisub-sync 0.1.0, Python 3.12
+    validations:
+      required: true
